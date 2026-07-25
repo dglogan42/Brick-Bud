@@ -59,3 +59,7 @@ figure, edit `src/data/series.ts`.
   storage will erase your progress — there's no sync or backup yet.
 - "LEGO" and "Collectible Minifigures" are trademarks of the LEGO Group. This is an
   unofficial, fan-made tracker and isn't affiliated with or endorsed by LEGO.
+
+## License
+
+[MIT](LICENSE)
